@@ -566,6 +566,78 @@
                 </div>
             </div>
 
+            <!-- Project 5: CareerPath AI -->
+            <div class="project-card" data-categories="ai ml ds web">
+                <div class="project-image-wrapper">
+                    <!-- Inline SVG showing AI career pathway and skill gap roadmap -->
+                    <svg width="100%" height="100%" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" style="background:#0f172a;">
+                        <defs>
+                            <linearGradient id="careerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#3b82f6" />
+                                <stop offset="50%" stop-color="#8b5cf6" />
+                                <stop offset="100%" stop-color="#10b981" />
+                            </linearGradient>
+                            <linearGradient id="careerGlow" x1="0%" y1="100%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.25" />
+                                <stop offset="100%" stop-color="#10b981" stop-opacity="0.25" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Grid lines -->
+                        <path d="M 0,50 L 400,50 M 0,100 L 400,100 M 0,150 L 400,150 M 100,0 L 100,200 M 200,0 L 200,200 M 300,0 L 300,200" stroke="#1e293b" stroke-width="1"/>
+
+                        <!-- Ambient glow ring -->
+                        <circle cx="200" cy="95" r="62" fill="url(#careerGlow)" />
+
+                        <!-- Career pathway curve -->
+                        <path d="M 55,140 C 120,140 135,75 200,75 C 265,75 280,50 345,50" fill="none" stroke="url(#careerGrad)" stroke-width="3" />
+                        <path d="M 55,140 Q 150,150 235,120 T 345,105" fill="none" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7" />
+
+                        <!-- Milestone nodes -->
+                        <circle cx="55" cy="140" r="7" fill="#3b82f6" />
+                        <circle cx="135" cy="103" r="6" fill="#8b5cf6" />
+                        <circle cx="200" cy="75" r="9" fill="#0f172a" stroke="#10b981" stroke-width="3" />
+                        <circle cx="275" cy="57" r="6" fill="#8b5cf6" />
+                        <circle cx="345" cy="50" r="8" fill="#10b981" />
+
+                        <!-- Labels -->
+                        <rect x="24" y="20" width="128" height="28" rx="6" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5" />
+                        <text x="88" y="38" font-family="'Outfit', sans-serif" font-weight="700" font-size="10" fill="#ffffff" text-anchor="middle">B.Tech AI Guide (EN / TE)</text>
+
+                        <rect x="248" y="130" width="128" height="28" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+                        <text x="312" y="148" font-family="'Outfit', sans-serif" font-weight="700" font-size="10" fill="#ffffff" text-anchor="middle">Skill Gap &amp; Roadmap</text>
+
+                        <!-- Title -->
+                        <text x="200" y="182" font-family="'Outfit', sans-serif" font-weight="800" font-size="12" fill="#ffffff" text-anchor="middle">CAREERPATH AI</text>
+                    </svg>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">CareerPath AI</h3>
+                    <p class="project-desc">An AI-powered personalized career guidance platform for B.Tech students across all engineering branches.</p>
+
+                    <div class="project-results">
+                        <div class="project-results-title">Key Features</div>
+                        <div class="project-results-text">AI career recommendations, skill gap analysis, learning roadmaps, resume analysis, interview preparation, job exploration, and bilingual AI career assistant (English &amp; Telugu)</div>
+                    </div>
+
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Scikit-learn</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://careerpath-ai-frontend-8w8m.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary project-track">
+                            <i data-lucide="external-link"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/Dinesh-0830/CareerPath-AI" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-track">
+                            <i data-lucide="github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </section>
 
